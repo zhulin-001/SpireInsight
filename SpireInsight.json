@@ -1,0 +1,8 @@
+{
+  "id": "spireinsight",
+  "name": "SpireInsight",
+  "version": "0.1.0",
+  "author": "TODO",
+  "description": "Starter scaffold for run analysis and reward recommendation features.",
+  "entry": "scripts/ModEntry.cs"
+}

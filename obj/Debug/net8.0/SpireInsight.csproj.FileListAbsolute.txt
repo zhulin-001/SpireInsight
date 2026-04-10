@@ -1,0 +1,12 @@
+D:\Documents\GitHub\SpireInsight\bin\Debug\net8.0\SpireInsight.deps.json
+D:\Documents\GitHub\SpireInsight\bin\Debug\net8.0\SpireInsight.dll
+D:\Documents\GitHub\SpireInsight\bin\Debug\net8.0\SpireInsight.pdb
+D:\Documents\GitHub\SpireInsight\obj\Debug\net8.0\SpireInsight.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documents\GitHub\SpireInsight\obj\Debug\net8.0\SpireInsight.AssemblyInfoInputs.cache
+D:\Documents\GitHub\SpireInsight\obj\Debug\net8.0\SpireInsight.AssemblyInfo.cs
+D:\Documents\GitHub\SpireInsight\obj\Debug\net8.0\SpireInsight.csproj.CoreCompileInputs.cache
+D:\Documents\GitHub\SpireInsight\obj\Debug\net8.0\SpireInsight.sourcelink.json
+D:\Documents\GitHub\SpireInsight\obj\Debug\net8.0\SpireInsight.dll
+D:\Documents\GitHub\SpireInsight\obj\Debug\net8.0\refint\SpireInsight.dll
+D:\Documents\GitHub\SpireInsight\obj\Debug\net8.0\SpireInsight.pdb
+D:\Documents\GitHub\SpireInsight\obj\Debug\net8.0\ref\SpireInsight.dll
